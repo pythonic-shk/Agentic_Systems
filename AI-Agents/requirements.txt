@@ -1,0 +1,10 @@
+langchain
+langchain_core
+langchain-mistralai
+langchain-community
+langchain-experimental
+pypdf
+langgraph
+chromadb
+sentence-transformers
+duckduckgo-search
